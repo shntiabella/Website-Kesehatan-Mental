@@ -17,21 +17,21 @@ function About() {
       <div className="doctor-grid">
 
         <div className="doctor-card">
-          <img src="/images/fadila.jpeg" alt="Fadilla" className="doctor-image" />
+          <img src={`${process.env.PUBLIC_URL}/images/fadila.jpeg`} alt="Fadilla" className="doctor-image" />
           <h3>Fadilla Rizky Ramadani</h3>
           <p><strong>NPM:</strong> G1A024012</p>
           <p style={{ color: "#666" }}>Berfokus pada desain antarmuka yang nyaman digunakan</p>
         </div>
 
         <div className="doctor-card">
-          <img src="/images/Bella.jpeg" alt="Shintia" className="doctor-image" />
+          <img src={`${process.env.PUBLIC_URL}/images/Bella.jpeg`} alt="Shintia" className="doctor-image" />
           <h3>Shintia Bella</h3>
           <p><strong>NPM:</strong> G1A024014</p>
           <p style={{ color: "#666" }}>Berperan dalam mengembangkan tampilan dan struktur website MediCare</p>
         </div>
 
         <div className="doctor-card">
-          <img src="/images/fikri.jpeg" alt="Fikri" className="doctor-image" />
+          <img src={`${process.env.PUBLIC_URL}/images/fikri.jpeg`} alt="Fikri" className="doctor-image" />
           <h3>Fikri Pangah Wijaya</h3>
           <p><strong>NPM:</strong> G1A024042</p>
           <p style={{ color: "#666" }}>Mengembangkan fitur dan alur sistem agar aplikasi berjalan dengan baik</p>

@@ -9,83 +9,83 @@ function Consultation() {
   const doctors = [
     {
       id: 1,
-      image: "/images/Ahsan.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Ahsan.jpeg`,
       name: "dr. Ahsan Nurfauzi, Sp,Kj",
       specialty: "Psikiater",
       schedule: "Senin - Jumat (08.00 - 14.00)"
     },
     {
       id: 2,
-      image: "/images/Alfariz.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Alfariz.jpeg`,
       name: "dr. Muhammad Alfariz, Sp,Kj",
       specialty: "Psikiater",
       schedule: "Senin - Sabtu (09.00 - 15.00)"
     },
     {
       id: 3,
-      image: "/images/Azka.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Azka.jpeg`,
       name: "Azka Fathiya, M.Psi., Psikolog",
       specialty: "Psikolog Klinis",
       schedule: "Selasa - Jumat (10.00 - 16.00)"
     },
     {
       id: 4,
-      image: "/images/Leksa.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Leksa.jpeg`,
       name: "Leksa Alfiora, M.Psi., Psikolog",
       specialty: "Psikolog Klinis Dewasa",
       schedule: "Senin - Kamis (08.00 - 13.00)"
     },
     {
       id: 5,
-      image: "/images/Rafi.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Rafi.jpeg`,
       name: "Rafi Pratama, M.Psi., Psikolog",
       specialty: "Psikolog Umum",
       schedule: "Senin - Jumat (07.00 - 12.00)"
     },
     {
       id: 6,
-      image: "/images/Sisi.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Sisi.jpeg`,
       name: "dr. Sisi Pricilia, Sp,Kj",
       specialty: "Psikiater",
       schedule: "Senin - Sabtu (10.00 - 16.00)"
     },
     {
       id: 7,
-      image: "/images/Tamara.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Tamara.jpeg`,
       name: "dr. Tamara Laila, Sp,Kj",
       specialty: "Psikiater",
       schedule: "Selasa - Minggu (09.00 - 14.00)"
     },
     {
       id: 8,
-      image: "/images/Kevin.jpeg",
+      image: `${process.env.PUBLIC_URL}/images/Kevin.jpeg`,
       name: "dr. Kevin Revano",
       specialty: "Psikolog Umum",
       schedule: "Senin - Jumat (13.00 - 19.00)"
     },
     {
       id: 9,
-      image: "/images/Andir.png",
+      image: `${process.env.PUBLIC_URL}/images/Andir.png`,
       name: "dr. Andir Pradana put, Sp,Kj",
       specialty: "Psikolog Klinis Dewasa",
       schedule: "Senin - Kamis (08.00 - 12.00)"
     },
     {
       id: 10,
-      image: "/images/Paisal.png",
+      image: `${process.env.PUBLIC_URL}/images/Paisal.png`,
       name: "Faisal Ar-Rahman, M.Psi., Psikolog",
       specialty: "Konselor Kesehatan Mental",
       schedule: "Senin - Minggu (10.00 - 17.00)"
     }, {
       id: 11,
-      image: "/images/dzaki.png",
+      image: `${process.env.PUBLIC_URL}/images/dzaki.png`,
       name: "Sulthon Dzaki, M.Psi., Psikolog",
       specialty: "Konselor Kesehatan Mental",
       schedule: "Senin - Jumat (08.00 - 17.00)"
     },
     {
       id: 12,
-      image: "/images/kadafi.png",
+      image: `${process.env.PUBLIC_URL}/images/kadafi.png`,
       name: "Kadafi Naufala M.Psi., Psikolog",
       specialty: "Psikolog Klinis",
       schedule: "Senin - Minggu (10.00 - 17.00)"
