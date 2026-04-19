@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Website-Kesehatan-Mental/static/css/main.d20494c4.css",
+    "main.js": "/Website-Kesehatan-Mental/static/js/main.f65eb234.js",
+    "static/js/453.d3435069.chunk.js": "/Website-Kesehatan-Mental/static/js/453.d3435069.chunk.js",
+    "index.html": "/Website-Kesehatan-Mental/index.html",
+    "main.d20494c4.css.map": "/Website-Kesehatan-Mental/static/css/main.d20494c4.css.map",
+    "main.f65eb234.js.map": "/Website-Kesehatan-Mental/static/js/main.f65eb234.js.map",
+    "453.d3435069.chunk.js.map": "/Website-Kesehatan-Mental/static/js/453.d3435069.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d20494c4.css",
+    "static/js/main.f65eb234.js"
+  ]
+}
