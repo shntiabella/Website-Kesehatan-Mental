@@ -13,7 +13,7 @@ import History from "./pages/History";
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Website-Kesehatan-Mental">
       <Navbar />
 
       <Routes>
